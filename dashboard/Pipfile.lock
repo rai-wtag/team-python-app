@@ -1,0 +1,54 @@
+{
+    "_meta": {
+        "hash": {
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "pipfile-spec": 6,
+        "requires": {
+            "python_version": "3.9"
+        },
+        "sources": [
+            {
+                "name": "pypi",
+                "url": "https://pypi.org/simple",
+                "verify_ssl": true
+            }
+        ]
+    },
+    "default": {
+        "flask": {
+            "version": "==1.1.2"
+        },
+        "werkzeug": {
+            "version": "==1.0.1"
+        },
+        "jinja2": {
+            "version": "==2.11.2"
+        },
+        "markupsafe": {
+            "version": "==1.1.1"
+        },
+        "itsdangerous": {
+            "version": "==1.1.0"
+        },
+        "click": {
+            "version": "==7.1.2"
+        },
+        "cryptography": {
+            "version": "==3.3.1"
+        },
+        "cffi": {
+            "version": "==1.14.4"
+        },
+        "pycparser": {
+            "version": "==2.20"
+        },
+        "six": {
+            "version": "==1.16.0"
+        },
+        "gunicorn": {
+            "version": "==20.0.4"
+        }
+    },
+    "develop": {}
+}

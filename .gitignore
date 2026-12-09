@@ -1,0 +1,5 @@
+trivy-report.*
+sbom.json
+inventory.json
+renovate-report.json
+node_modules/
